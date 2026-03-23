@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attractive Man Blueprint — Devenir Physiquement Irrésistible</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #0f0f11;
+  --surface:   #1a1a1c;
+  --surface2:  #222224;
+  --border:    #2a2a2e;
+  --red:       #D62828;
+  --red-h:     #ff3333;
+  --gold:      #C9A84C;
+  --gold-l:    #e8c96a;
+  --cream:     #f0efea;
+  --gray:      #8e8e93;
+  --white:     #ffffff;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--cream);
+  font-family: 'Barlow', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── NOISE OVERLAY */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0.4;
+}
+
+/* ── TOPBAR */
+.topbar {
+  background: var(--red);
+  text-align: center;
+  padding: 10px 20px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+.topbar span { color: var(--gold-l); }
+
+/* ── CONTAINER */
+.container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+.container-wide { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+
+/* ── HERO */
+.hero {
+  position: relative;
+  padding: 90px 0 80px;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 15% 100%, rgba(214,40,40,0.18) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 0%, rgba(201,168,76,0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+.hero-eyebrow::before {
+  content: '';
+  width: 28px; height: 2px;
+  background: var(--gold);
+}
+.hero h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(64px, 10vw, 110px);
+  line-height: 0.88;
+  letter-spacing: 1px;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+.hero h1 em {
+  display: block;
+  color: var(--red);
+  font-style: normal;
+}
+.hero-sub {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(18px, 3vw, 26px);
+  font-weight: 300;
+  letter-spacing: 1px;
+  color: var(--gray);
+  margin: 16px 0 32px;
+  max-width: 600px;
+}
+.hero-sub strong { color: var(--cream); font-weight: 600; }
+
+/* CTA button */
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--red);
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  padding: 18px 40px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.25s;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+}
+.btn-cta::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.btn-cta:hover { background: var(--red-h); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(214,40,40,0.4); }
+.btn-cta:hover::before { opacity: 1; }
+.btn-cta .arrow { font-size: 18px; transition: transform 0.2s; }
+.btn-cta:hover .arrow { transform: translateX(4px); }
+
+.price-tag {
+  margin-top: 16px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  color: var(--gray);
+  letter-spacing: 1px;
+}
+.price-tag strong {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Big watermark text */
+.hero-watermark {
+  position: absolute;
+  right: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 320px;
+  color: rgba(255,255,255,0.018);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -10px;
+}
+
+/* ── DIVIDER */
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+  margin: 0;
+}
+
+/* ── PAIN SECTION */
+.pain {
+  padding: 80px 0;
+  position: relative;
+}
+.section-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 16px;
+}
+.pain h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(36px, 6vw, 58px);
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 24px;
+}
+.pain-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 32px;
+}
+@media(max-width:600px){ .pain-list { grid-template-columns: 1fr; } }
+.pain-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--red);
+  padding: 16px 18px;
+  font-size: 14px;
+  color: var(--cream);
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+}
+.pain-item.visible { opacity: 1; transform: translateY(0); }
+.pain-item::before {
+  content: '×';
+  color: var(--red);
+  font-size: 18px;
+  font-weight: 900;
+  margin-right: 10px;
+}
+
+/* ── QUOTE BREAK */
+.quote-break {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 50px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.quote-break::before {
+  content: '"';
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 300px;
+  color: rgba(214,40,40,0.05);
+  top: -60px; left: 20px;
+  line-height: 1;
+  pointer-events: none;
+}
+.quote-text {
+  font-family: 'Barlow', sans-serif;
+  font-size: clamp(20px, 3.5vw, 30px);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--white);
+  max-width: 680px;
+  margin: 0 auto 16px;
+  line-height: 1.4;
+}
+.quote-text strong { color: var(--gold); font-style: normal; font-weight: 600; }
+.quote-source {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: var(--gray);
+  text-transform: uppercase;
+}
+
+/* ── SOLUTION */
+.solution {
+  padding: 80px 0;
+}
+.solution h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(36px, 6vw, 60px);
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+.solution-intro {
+  font-size: 16px;
+  color: var(--gray);
+  max-width: 580px;
+  margin-bottom: 50px;
+}
+
+/* Zone cards */
+.zones-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  margin-bottom: 16px;
+}
+@media(max-width:600px){ .zones-grid { grid-template-columns: 1fr; } }
+.zone-card {
+  background: var(--surface);
+  padding: 28px 24px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: all 0.3s;
+  opacity: 0;
+  transform: translateY(24px);
+}
+.zone-card.visible { opacity: 1; transform: translateY(0); }
+.zone-card:hover {
+  border-color: var(--red);
+  background: var(--surface2);
+}
+.zone-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 3px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+.zone-card:hover::before { transform: scaleX(1); }
+.zone-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 64px;
+  color: rgba(214,40,40,0.12);
+  line-height: 1;
+  position: absolute;
+  right: 16px;
+  top: 8px;
+  pointer-events: none;
+}
+.zone-tag {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--red);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.zone-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+.zone-desc {
+  font-size: 13px;
+  color: var(--gray);
+  line-height: 1.6;
+}
+.zone-desc strong { color: var(--cream); }
+
+/* Zone 5 spans full width */
+.zone-card.full { grid-column: 1 / -1; }
+
+/* ── WHAT YOU GET */
+.what-you-get {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 80px 0;
+}
+.what-you-get h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(34px, 5vw, 54px);
+  color: var(--white);
+  margin-bottom: 40px;
+}
+.wyg-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media(max-width:600px){ .wyg-list { grid-template-columns: 1fr; } }
+.wyg-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.wyg-icon {
+  width: 32px; height: 32px;
+  background: rgba(214,40,40,0.15);
+  border: 1px solid rgba(214,40,40,0.3);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+  color: var(--red);
+  font-weight: 900;
+}
+.wyg-text strong {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+.wyg-text span { font-size: 13px; color: var(--gray); }
+
+/* ── FOR WHO */
+.for-who { padding: 80px 0; }
+.for-who h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(34px, 5vw, 54px);
+  color: var(--white);
+  margin-bottom: 32px;
+}
+.for-who-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+@media(max-width:600px){ .for-who-grid { grid-template-columns: 1fr; } }
+.for-col h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid;
+}
+.for-col.yes h3 { color: var(--gold); border-color: var(--gold); }
+.for-col.no  h3 { color: var(--gray); border-color: var(--border); }
+.for-col ul { list-style: none; }
+.for-col ul li {
+  font-size: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--cream);
+  display: flex;
+  gap: 10px;
+}
+.for-col ul li::before { flex-shrink: 0; }
+.for-col.yes ul li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+.for-col.no  ul li::before { content: '✗'; color: var(--gray); }
+
+/* ── TESTIMONIALS */
+.testimonials {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 80px 0;
+}
+.testimonials h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(34px, 5vw, 54px);
+  color: var(--white);
+  margin-bottom: 40px;
+}
+.testi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+@media(max-width:700px){ .testi-grid { grid-template-columns: 1fr; } }
+.testi-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 24px;
+  position: relative;
+}
+.testi-stars {
+  color: var(--gold);
+  font-size: 14px;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+.testi-text {
+  font-size: 13px;
+  color: var(--cream);
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.testi-name {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--gray);
+  text-transform: uppercase;
+}
+.testi-card::before {
+  content: '"';
+  position: absolute;
+  top: 12px; right: 16px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 60px;
+  color: rgba(214,40,40,0.15);
+  line-height: 1;
+}
+
+/* ── OFFER BOX */
+.offer-section { padding: 80px 0; }
+.offer-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.offer-box::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--red), var(--gold));
+}
+.offer-inner { padding: 50px 48px; }
+@media(max-width:600px){ .offer-inner { padding: 32px 24px; } }
+
+.offer-label {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.offer-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(40px, 7vw, 70px);
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.offer-subtitle {
+  font-size: 15px;
+  color: var(--gray);
+  margin-bottom: 36px;
+}
+
+.offer-includes {
+  list-style: none;
+  margin-bottom: 40px;
+  display: grid;
+  gap: 10px;
+}
+.offer-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  color: var(--cream);
+  padding: 12px 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.offer-includes li .check {
+  color: var(--red);
+  font-size: 16px;
+  font-weight: 900;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.offer-includes li strong { color: var(--white); }
+
+.offer-price-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+.offer-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 72px;
+  color: var(--gold);
+  line-height: 1;
+}
+.offer-price sup {
+  font-size: 28px;
+  vertical-align: super;
+  color: var(--gold);
+}
+.offer-price-note {
+  font-size: 13px;
+  color: var(--gray);
+  line-height: 1.5;
+}
+.offer-price-note del { color: #555; }
+
+.btn-cta-large {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: var(--red);
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 4px;
+  padding: 22px 48px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.25s;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+}
+.btn-cta-large::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.btn-cta-large:hover { background: var(--red-h); transform: translateY(-2px); box-shadow: 0 16px 50px rgba(214,40,40,0.45); }
+.btn-cta-large:hover::after { opacity: 1; }
+
+.secure-note {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 12px;
+  color: #555;
+  letter-spacing: 0.5px;
+}
+.secure-note span { color: var(--gray); }
+
+/* ── URGENCY BAR */
+.urgency {
+  background: rgba(214,40,40,0.08);
+  border: 1px solid rgba(214,40,40,0.2);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+.urgency-dot {
+  width: 8px; height: 8px;
+  background: var(--red);
+  border-radius: 50%;
+  animation: pulse 1.4s ease-in-out infinite;
+  flex-shrink: 0;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.7); }
+}
+.urgency-text {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--cream);
+}
+
+/* ── FAQ */
+.faq { padding: 80px 0; }
+.faq h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(34px, 5vw, 54px);
+  color: var(--white);
+  margin-bottom: 40px;
+}
+.faq-item {
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.faq-q {
+  width: 100%;
+  background: none;
+  border: none;
+  color: var(--white);
+  text-align: left;
+  padding: 20px 0;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  transition: color 0.2s;
+}
+.faq-q:hover { color: var(--red); }
+.faq-icon {
+  font-size: 20px;
+  color: var(--red);
+  transition: transform 0.3s;
+  flex-shrink: 0;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s;
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.7;
+}
+.faq-item.open .faq-a { max-height: 300px; padding-bottom: 20px; }
+
+/* ── FINAL CTA */
+.final-cta {
+  position: relative;
+  padding: 100px 0;
+  text-align: center;
+  overflow: hidden;
+}
+.final-cta::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(214,40,40,0.2) 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 0%, rgba(201,168,76,0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+.final-cta h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(44px, 8vw, 86px);
+  color: var(--white);
+  line-height: 0.95;
+  margin-bottom: 20px;
+}
+.final-cta h2 span { color: var(--red); }
+.final-cta p {
+  font-size: 16px;
+  color: var(--gray);
+  max-width: 480px;
+  margin: 0 auto 36px;
+}
+
+/* ── FOOTER */
+footer {
+  background: #0a0a0b;
+  border-top: 1px solid var(--border);
+  padding: 30px 0;
+  text-align: center;
+}
+.footer-brand {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 4px;
+  color: var(--red);
+  margin-bottom: 8px;
+}
+.footer-copy {
+  font-size: 12px;
+  color: #444;
+  letter-spacing: 0.5px;
+}
+
+/* ── ANIMATIONS */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.hero-eyebrow { animation: fadeUp 0.6s ease 0.1s both; }
+.hero h1      { animation: fadeUp 0.6s ease 0.2s both; }
+.hero-sub     { animation: fadeUp 0.6s ease 0.35s both; }
+.hero .btn-cta { animation: fadeUp 0.6s ease 0.5s both; }
+.hero .price-tag { animation: fadeUp 0.6s ease 0.6s both; }
+
+/* Sticky bottom CTA bar on mobile */
+.sticky-cta {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--surface);
+  border-top: 2px solid var(--red);
+  padding: 12px 20px;
+  z-index: 998;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+@media(max-width:640px){ .sticky-cta { display: flex; } }
+.sticky-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 24px;
+  color: var(--gold);
+}
+.sticky-btn {
+  background: var(--red);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media(max-width:640px){
+  .offer-inner { padding: 28px 20px; }
+  .wyg-list, .for-who-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  🔥 Offre limitée communauté — Accès immédiat après paiement — <span>1 000 FCFA seulement</span>
+</div>
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">NOSIMPSZONE — GUIDE EXCLUSIF</div>
+    <h1>
+      ATTRACTIVE<br>
+      MAN
+      <em>BLUEPRINT</em>
+    </h1>
+    <p class="hero-sub">
+      <strong>Devenir Physiquement Irrésistible</strong> —<br>
+      Ce que les femmes remarquent vraiment
+    </p>
+    <a href="#offre" class="btn-cta">
+      JE VEUX LE GUIDE MAINTENANT
+      <span class="arrow">→</span>
+    </a>
+    <div class="price-tag">
+      Offre limitée · <strong>1 000 FCFA</strong> · Téléchargement PDF
+    </div>
+  </div>
+  <div class="hero-watermark">AMB</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     PAIN
+══════════════════════════════════ -->
+<section class="pain">
+  <div class="container">
+    <div class="section-label">Le problème que personne ne te dit</div>
+    <h2>TU TRAVAILLES DUR.<br>MAIS ELLE NE TE VOIT PAS.</h2>
+    <p style="font-size:16px;color:var(--gray);max-width:580px;line-height:1.7;">
+      Tu as peut-être du charme. De l'intelligence. Un bon cœur. Mais avant qu'elle s'en rende compte,
+      elle t'a <strong style="color:var(--cream)">déjà classé</strong> — en moins de 3 secondes.
+      Sur la base d'une seule chose : ton apparence physique.
+    </p>
+    <ul class="pain-list">
+      <li class="pain-item">Tu passes inaperçu dans une pièce alors que d'autres hommes captent toute l'attention</li>
+      <li class="pain-item">Tu soignes ta personnalité mais personne ne t'approche pour la découvrir</li>
+      <li class="pain-item">Tu te demandes ce que font différemment ces hommes que les femmes remarquent</li>
+      <li class="pain-item">Tu portes des vêtements sans vraiment savoir si ça te va ou non</li>
+      <li class="pain-item">Ta peau, tes cheveux, ta barbe — tu gères ça "au feeling" depuis des années</li>
+      <li class="pain-item">Tu n'as jamais eu de guide structuré pour devenir physiquement magnétique</li>
+    </ul>
+  </div>
+</section>
+
+<!-- QUOTE BREAK -->
+<div class="quote-break">
+  <div class="container">
+    <p class="quote-text">
+      "L'attraction physique n'est pas une loterie génétique.<br>
+      C'est <strong>un système</strong>. Et comme tout système, il s'apprend."
+    </p>
+    <div class="quote-source">— Attractive Man Blueprint</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     SOLUTION — LES 5 ZONES
+══════════════════════════════════ -->
+<section class="solution">
+  <div class="container">
+    <div class="section-label">La solution</div>
+    <h2>5 ZONES.<br>UN SYSTÈME COMPLET.</h2>
+    <p class="solution-intro">
+      L'attractivité masculine se décompose en 5 leviers précis. Active-les tous, et tu deviens l'homme que les femmes remarquent — sans effort apparent.
+    </p>
+
+    <div class="zones-grid">
+      <div class="zone-card" style="transition-delay:0.1s">
+        <div class="zone-num">1</div>
+        <div class="zone-tag">Zone 01</div>
+        <div class="zone-title">Visage & Peau</div>
+        <div class="zone-desc">
+          Ta première impression se joue ici. <strong>Routine matin & soir</strong>, traitement des imperfections spécifiques aux peaux foncées, morphologie de visage — tu sors avec une peau nette et lumineuse qui communique la santé.
+        </div>
+      </div>
+      <div class="zone-card" style="transition-delay:0.2s">
+        <div class="zone-num">2</div>
+        <div class="zone-tag">Zone 02</div>
+        <div class="zone-title">Cheveux & Barbe</div>
+        <div class="zone-desc">
+          Ton identité visuelle masculine. <strong>Quelle coupe selon ta tête</strong>, comment entretenir ta barbe au millimètre, les produits essentiels — tu définis une signature qui impose le respect.
+        </div>
+      </div>
+      <div class="zone-card" style="transition-delay:0.3s">
+        <div class="zone-num">3</div>
+        <div class="zone-tag">Zone 03</div>
+        <div class="zone-title">Corps & Silhouette</div>
+        <div class="zone-desc">
+          La structure de puissance. <strong>Programme d'entraînement esthétique</strong>, nutrition adaptée, et l'arme secrète que personne ne te dit : la posture. Celle que tu peux corriger dès aujourd'hui.
+        </div>
+      </div>
+      <div class="zone-card" style="transition-delay:0.4s">
+        <div class="zone-num">4</div>
+        <div class="zone-tag">Zone 04</div>
+        <div class="zone-title">Style Vestimentaire</div>
+        <div class="zone-desc">
+          Ton armure sociale. Les <strong>6 règles d'or</strong> du style masculin, la garde-robe capsule complète, les codes vestimentaires maîtrisés — sans budget illimité, juste avec les bonnes connaissances.
+        </div>
+      </div>
+      <div class="zone-card full" style="transition-delay:0.5s">
+        <div class="zone-num">5</div>
+        <div class="zone-tag">Zone 05</div>
+        <div class="zone-title">Hygiène & Odeur</div>
+        <div class="zone-desc">
+          Ton impact invisible — mais le plus mémorable. <strong>L'art de la fragrance masculine</strong>, quels parfums choisir au Sénégal et en Afrique de l'Ouest, le rituel complet quotidien/hebdomadaire/mensuel. Une femme n'oublie jamais un homme qui sent bien.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     WHAT YOU GET
+══════════════════════════════════ -->
+<section class="what-you-get">
+  <div class="container">
+    <div class="section-label">Ce que tu reçois</div>
+    <h2>TOUT CE QU'IL Y A<br>DANS LE GUIDE</h2>
+    <div class="wyg-list">
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Guide PDF complet 40+ pages</strong>
+          <span>Structuré, illustré, actionnable. Un standard premium.</span>
+        </div>
+      </div>
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Les 6 morphologies de visage</strong>
+          <span>Quelle coupe & quelle barbe selon TON visage précisément.</span>
+        </div>
+      </div>
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Routine peau complète matin & soir</strong>
+          <span>Adaptée aux peaux africaines et peaux foncées.</span>
+        </div>
+      </div>
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Programme musculation esthétique 4j/semaine</strong>
+          <span>Objectif silhouette en V — pas bodybuilder, magnétique.</span>
+        </div>
+      </div>
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Garde-robe capsule complète</strong>
+          <span>Les pièces exactes à avoir. Codes vestimentaires maîtrisés.</span>
+        </div>
+      </div>
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Sélection de parfums Afrique de l'Ouest</strong>
+          <span>Accessibles, efficaces, mémorables. Al Rehab, Dior, YSL.</span>
+        </div>
+      </div>
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Rituel complet quotidien / hebdo / mensuel</strong>
+          <span>21 jours pour que ça devienne automatique.</span>
+        </div>
+      </div>
+      <div class="wyg-item">
+        <div class="wyg-icon">✓</div>
+        <div class="wyg-text">
+          <strong>Checklist actionnable par zone</strong>
+          <span>Suis ta progression. Coche. Avance.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOR WHO
+══════════════════════════════════ -->
+<section class="for-who">
+  <div class="container">
+    <div class="section-label">À qui s'adresse ce guide</div>
+    <h2>CE GUIDE EST FAIT<br>POUR TOI SI…</h2>
+    <div class="for-who-grid">
+      <div class="for-col yes">
+        <h3>✓ Ce guide est pour toi</h3>
+        <ul>
+          <li>Tu veux être l'homme qu'on remarque en entrant dans une pièce</li>
+          <li>Tu es prêt à appliquer un système concret pendant 30 jours</li>
+          <li>Tu n'as jamais eu de guide structuré sur l'apparence masculine</li>
+          <li>Tu veux des résultats rapides et visibles sans chirurgie</li>
+          <li>Tu comprends que l'attractivité se travaille et se maîtrise</li>
+        </ul>
+      </div>
+      <div class="for-col no">
+        <h3>✗ Ce guide n'est pas pour toi</h3>
+        <ul>
+          <li>Tu cherches une pilule magique sans effort de ta part</li>
+          <li>Tu penses que l'apparence n'a aucune importance</li>
+          <li>Tu n'es pas prêt à investir dans toi-même, même 1 000 FCFA</li>
+          <li>Tu attends que les femmes t'apprécient "tel quel" sans rien changer</li>
+          <li>Tu préfères se plaindre plutôt que d'agir</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ══════════════════════════════════
+     OFFER BOX
+══════════════════════════════════ -->
+<section class="offer-section" id="offre">
+  <div class="container">
+    <div class="offer-box">
+      <div class="offer-inner">
+        <div class="offer-label">Ton accès immédiat</div>
+        <div class="offer-title">ATTRACTIVE<br>MAN BLUEPRINT</div>
+        <div class="offer-subtitle">Devenir Physiquement Irrésistible — Ce que les femmes remarquent vraiment</div>
+
+        <ul class="offer-includes">
+          <li><span class="check">✓</span><span>Guide PDF premium — les 5 zones complètes</span></li>
+          <li><span class="check">✓</span><span>Routines <strong>matin & soir</strong> adaptées aux peaux africaines</span></li>
+          <li><span class="check">✓</span><span>Programme musculation + <strong>guide nutrition</strong> intégré</span></li>
+          <li><span class="check">✓</span><span>Garde-robe capsule + <strong>codes vestimentaires</strong> complets</span></li>
+          <li><span class="check">✓</span><span>Sélection parfums <strong>Afrique de l'Ouest</strong> accessibles</span></li>
+          <li><span class="check">✓</span><span><strong>Checklist actionnable</strong> — résultats visibles en 21 jours</span></li>
+          <li><span class="check">✓</span><span>Accès <strong>immédiat et à vie</strong> après paiement</span></li>
+        </ul>
+
+        <div class="offer-price-row">
+          <div class="offer-price">1&nbsp;000<sup>FCFA</sup></div>
+          <div class="offer-price-note">
+            Offre limitée communauté · Accès immédiat<br>
+            <del style="color:#444">Prix normal : 1 990 FCFA</del>
+          </div>
+        </div>
+
+        <a href="https://nosimpszone.mychariow.shop/prd_usok2q/checkout" class="btn-cta-large">
+          ⚡ ACCÉDER AU GUIDE MAINTENANT
+        </a>
+
+        <div class="secure-note">
+          🔒 Paiement sécurisé · <span>Téléchargement PDF instantané</span> · Accès à vie
+        </div>
+
+        <div class="urgency">
+          <div class="urgency-dot"></div>
+          <div class="urgency-text">⚠️ Offre réservée à la communauté — 1 000 FCFA · Places limitées</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FAQ
+══════════════════════════════════ -->
+<section class="faq">
+  <div class="container">
+    <div class="section-label">Questions fréquentes</div>
+    <h2>TU AS DES QUESTIONS ?</h2>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Comment je reçois le guide après paiement ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        Immédiatement après le paiement, tu reçois un lien de téléchargement. Le guide est au format PDF — tu peux le lire sur ton téléphone, ta tablette ou ton ordinateur. Accès à vie.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Est-ce que ça marche si je n'ai pas beaucoup de budget pour les produits ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        Oui. Le guide est conçu pour le contexte africain — tous les produits recommandés sont accessibles en Afrique de l'Ouest avec des alternatives à tous les budgets. Beaucoup des changements les plus impactants (posture, barbe, hygiène) ne coûtent quasiment rien.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        En combien de temps vais-je voir des résultats ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        Certains changements sont visibles en 48h (coupe de cheveux, contours de barbe, posture). La routine peau montre des résultats en 3-4 semaines. La transformation complète sur les 5 zones se voit en 30 jours d'application sérieuse.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Ce guide est-il adapté aux peaux foncées et aux cheveux crépus ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        Absolument. C'est même l'une de ses forces. Les routines peau sont spécifiquement adaptées aux problématiques des peaux foncées (hyperpigmentation, poils incarnés, teint terne). Les conseils cheveux couvrent tous les types de cheveux africains.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Je ne suis pas sportif — la partie corps est-elle accessible ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        Oui. Le guide part de zéro. Il explique les fondamentaux de la composition corporelle, donne un programme simple et efficace 4 jours/semaine, et insiste surtout sur la posture — l'élément le plus impactant et le plus accessible quelle que soit ta condition physique actuelle.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Pourquoi seulement 1 000 FCFA ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        C'est une offre exclusive réservée à la communauté. Le prix normal sera de 1 990 FCFA. Tu fais partie des premiers — profites-en maintenant avant que l'offre se ferme.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FINAL CTA
+══════════════════════════════════ -->
+<section class="final-cta">
+  <div class="container" style="position:relative;z-index:2;">
+    <h2>
+      ARRÊTE DE PASSER<br>
+      <span>INAPERÇU.</span>
+    </h2>
+    <p>
+      Le système est là. Le guide est là. Il ne manque plus que ta décision.
+      1 000 FCFA pour ne plus jamais entrer dans une pièce sans être remarqué.
+    </p>
+    <a href="https://nosimpszone.mychariow.shop/prd_usok2q/checkout" class="btn-cta" style="font-size:20px;padding:20px 44px;">
+      OUI, JE VEUX DEVENIR IRRÉSISTIBLE
+      <span class="arrow">→</span>
+    </a>
+    <div class="price-tag" style="margin-top:20px;">
+      Offre limitée · <strong>1 000 FCFA</strong> · PDF téléchargeable à vie
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">NOSIMPSZONE</div>
+  <div class="footer-copy">© 2025 Nosimpszone · Tous droits réservés · Guide numérique PDF</div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-cta">
+  <div class="sticky-price">1 000 FCFA</div>
+  <a href="https://nosimpszone.mychariow.shop/prd_usok2q/checkout" class="sticky-btn">ACCÉDER →</a>
+</div>
+
+<script>
+// ── FAQ Toggle
+function toggleFaq(btn) {
+  const item = btn.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// ── Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.pain-item, .zone-card').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
